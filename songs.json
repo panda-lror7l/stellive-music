@@ -1,0 +1,1075 @@
+{
+ "updated": "2026-12-01",
+ "source": "STELLIVE official YouTube channels",
+ "songs": [
+  {
+   "id": "G5tTozKJRD4",
+   "title": "여로",
+   "artist": "아라하시 타비",
+   "orig": "Arahashi Tabi 1st Single",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "original",
+    "night"
+   ],
+   "yt": "아라하시 타비 (Arahashi Tabi) | '여로'"
+  },
+  {
+   "id": "YcyDo-jp4YM",
+   "title": "Milky Way",
+   "artist": "STELLIVE",
+   "orig": "STELLIVE 1st Single",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "original",
+    "group"
+   ],
+   "yt": "STELLIVE (스텔라이브) ‘Milky Way’ Music Video"
+  },
+  {
+   "id": "d6MyuSLx4pY",
+   "title": "Starry Way",
+   "artist": "STELLIVE",
+   "orig": "STELLIVE",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "original",
+    "group",
+    "night"
+   ],
+   "yt": "Starry Way"
+  },
+  {
+   "id": "Jt6UCd7JhAA",
+   "title": "Stars Align",
+   "artist": "STELLIVE",
+   "orig": "Universe 1st Single",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "original",
+    "group"
+   ],
+   "yt": "스텔라이브 (StelLive) Universe | ‘Stars Align’"
+  },
+  {
+   "id": "v094-E3Pmtk",
+   "title": "STAR TRAIL",
+   "artist": "STELLIVE",
+   "orig": "STELLIVE 1st Album",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "original",
+    "group",
+    "hype"
+   ],
+   "yt": "스텔라이브 (StelLive) I 'STAR TRAIL (스타트레일)'"
+  },
+  {
+   "id": "m-rIYEw5uAs",
+   "title": "히로인이 되고싶어",
+   "artist": "STELLIVE",
+   "orig": "STELLIVE 1st Album",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "original",
+    "group",
+    "hype"
+   ],
+   "yt": "스텔라이브 (StelLive) | '히로인이 되고싶어'"
+  },
+  {
+   "id": "yiprl7-dU04",
+   "title": "마음악보",
+   "artist": "STELLIVE",
+   "orig": "Universe 2nd Single",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "original",
+    "group",
+    "night"
+   ],
+   "yt": "스텔라이브 (STELLIVE) Universe | '마음악보'"
+  },
+  {
+   "id": "XR81lQrRceg",
+   "title": "유성우",
+   "artist": "STELLIVE",
+   "orig": "Cliché 1st Single",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "original",
+    "group"
+   ],
+   "yt": "스텔라이브 (StelLive) Cliché | '유성우'"
+  },
+  {
+   "id": "GN-rdF8tEpU",
+   "title": "Our Tales",
+   "artist": "STELLIVE",
+   "orig": "Cliché",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "original",
+    "group",
+    "night"
+   ],
+   "yt": "스텔라이브 (StelLive) Cliché | ‘Our Tales’"
+  },
+  {
+   "id": "ZYSQLv_L26Y",
+   "title": "Maid My Way",
+   "artist": "아오쿠모 린",
+   "orig": "Cliché 1st EP 'Colorful Strokes'",
+   "members": [
+    "아오쿠모 린"
+   ],
+   "themes": [
+    "original",
+    "hype"
+   ],
+   "yt": "아오쿠모 린(Aokumo Rin) | 'Maid My Way'"
+  },
+  {
+   "id": "jvZRK7W7S9Y",
+   "title": "Hush Trap",
+   "artist": "하나코 나나",
+   "orig": "Cliché 1st EP 'Colorful Strokes'",
+   "members": [
+    "하나코 나나"
+   ],
+   "themes": [
+    "original"
+   ],
+   "yt": "하나코 나나(Hanako Nana) | 'Hush Trap'"
+  },
+  {
+   "id": "nsZmnwC9ukE",
+   "title": "베리베리스트로베리",
+   "artist": "텐코 시부키",
+   "orig": "Cliché 1st EP 'Colorful Strokes'",
+   "members": [
+    "텐코 시부키"
+   ],
+   "themes": [
+    "original",
+    "hype"
+   ],
+   "yt": "텐코 시부키(Tenko Shibuki) | 베리베리스트로베리 'Berry Verry Strawberry'"
+  },
+  {
+   "id": "P_oxx3_VpIY",
+   "title": "악당주의보",
+   "artist": "유즈하 리코",
+   "orig": "Cliché 1st EP 'Colorful Strokes'",
+   "members": [
+    "유즈하 리코"
+   ],
+   "themes": [
+    "original",
+    "hype"
+   ],
+   "yt": "유즈하 리코(Yuzuha Riko) | '악당주의보'"
+  },
+  {
+   "id": "_8uoathMY0A",
+   "title": "봄꿈",
+   "artist": "네네코 마시로",
+   "orig": "Neneko Mashiro 1st Single",
+   "members": [
+    "네네코 마시로"
+   ],
+   "themes": [
+    "original",
+    "night"
+   ],
+   "yt": "네네코 마시로(Neneko Mashiro) | ‘봄꿈’"
+  },
+  {
+   "id": "3_0Ut2tlxLM",
+   "title": "Festa!",
+   "artist": "아카네 리제",
+   "orig": "Akane Lize 1st Single",
+   "members": [
+    "아카네 리제"
+   ],
+   "themes": [
+    "original",
+    "hype"
+   ],
+   "yt": "아카네 리제(Akane Lize) | ‘Festa!’"
+  },
+  {
+   "id": "rQaluJS-Tc0",
+   "title": "하나 (夏拏)",
+   "artist": "시라유키 히나",
+   "orig": "Shirayuki Hina 1st Single",
+   "members": [
+    "시라유키 히나"
+   ],
+   "themes": [
+    "original",
+    "night"
+   ],
+   "yt": "시라유키 히나(Shirayuki Hina) | ‘하나(夏拏)’"
+  },
+  {
+   "id": "pkypi5nXSYM",
+   "title": "내꺼 하는 법",
+   "artist": "아야츠노 유니",
+   "orig": "Ayatsuno Yuni 1st Single",
+   "members": [
+    "아야츠노 유니"
+   ],
+   "themes": [
+    "original",
+    "hype"
+   ],
+   "yt": "아야츠노 유니 ( Ayatsuno Yuni ) | ‘내꺼 하는 법’ Music Video"
+  },
+  {
+   "id": "R_RAWjqdgTs",
+   "title": "SUPADOPA",
+   "artist": "아야츠노 유니",
+   "orig": "Ayatsuno Yuni 2nd Single",
+   "members": [
+    "아야츠노 유니"
+   ],
+   "themes": [
+    "original",
+    "hype"
+   ],
+   "yt": "아야츠노 유니 ( Ayatsuno Yuni ) | ‘SUPADOPA’ Music Video"
+  },
+  {
+   "id": "uTj88854gZ0",
+   "title": "Dear my fairy",
+   "artist": "시라유키 히나 · 네네코 마시로",
+   "orig": "Shirayuki Hina × Neneko Mashiro",
+   "members": [
+    "시라유키 히나",
+    "네네코 마시로"
+   ],
+   "themes": [
+    "original",
+    "group",
+    "night"
+   ],
+   "yt": "시라유키 히나 X 네네코 마시로 | ‘Dear my fairy’"
+  },
+  {
+   "id": "5j8voUwxzmU",
+   "title": "낮에 뜨는 달",
+   "artist": "아라하시 타비",
+   "orig": "안예은 Cover",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "낮에 뜨는 달 ( 안예은 ) / 아라하시 타비 Cover"
+  },
+  {
+   "id": "HBoqsgRoDw4",
+   "title": "첫사랑",
+   "artist": "아라하시 타비",
+   "orig": "백아 Cover",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "첫사랑 ( 백아 ) / 아라하시 타비 Cover"
+  },
+  {
+   "id": "Pgd_XVwBVU0",
+   "title": "사신 (死神)",
+   "artist": "아라하시 타비",
+   "orig": "요네즈 켄시 Cover",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "死神(사신) / 아라하시 타비 Cover"
+  },
+  {
+   "id": "gGQqeRJub3E",
+   "title": "HERO",
+   "artist": "아라하시 타비",
+   "orig": "LUCY Cover",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "HERO (LUCY) / 아라하시 타비 Cover"
+  },
+  {
+   "id": "1HCo6-YL9AY",
+   "title": "Ref:rain",
+   "artist": "아라하시 타비",
+   "orig": "Aimer Cover",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "Ref:rain - Aimerㅣ아라하시 타비(Arahashi Tabi) 「COVER」"
+  },
+  {
+   "id": "uBtFoUXR9Qc",
+   "title": "물떼새 (千鳥)",
+   "artist": "아라하시 타비",
+   "orig": "요루시카 Cover",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "물떼새[ヨルシカ - 千鳥]ㅣ아라하시 타비 Cover"
+  },
+  {
+   "id": "nwqIoe_3zbE",
+   "title": "High Hopes",
+   "artist": "아라하시 타비",
+   "orig": "Panic! At The Disco Cover",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "High Hopes - Panic! At The Discoㅣ아라하시 타비 Cover"
+  },
+  {
+   "id": "PybjJ4CUDF8",
+   "title": "BE SOMEBODY",
+   "artist": "아라하시 타비",
+   "orig": "육성재 Cover",
+   "members": [
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "BE SOMEBODY (육성재) / 아라하시 타비 Cover"
+  },
+  {
+   "id": "9S3if_u5n_Q",
+   "title": "소녀레이 (少女レイ)",
+   "artist": "아오쿠모 린",
+   "orig": "みきとP Cover",
+   "members": [
+    "아오쿠모 린"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "소녀레이 [みきとP 『 少女レイ』] / 아오쿠모 린(Aokumo Rin) Cover"
+  },
+  {
+   "id": "5rQSMZLi5z4",
+   "title": "아이네 클라이네",
+   "artist": "아오쿠모 린",
+   "orig": "요네즈 켄시 Cover",
+   "members": [
+    "아오쿠모 린"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "아이네 클라이네 (アイネクライネ : 요네즈 켄시) / 아오쿠모 린(Aokumo Rin) Cover"
+  },
+  {
+   "id": "QXUxnxoOIOI",
+   "title": "AIZO",
+   "artist": "아오쿠모 린",
+   "orig": "King Gnu Cover",
+   "members": [
+    "아오쿠모 린"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "AIZO [King Gnu] / 아오쿠모 린(Aokumo Rin) Cover"
+  },
+  {
+   "id": "jyU6GkzD2CA",
+   "title": "사신 (死神)",
+   "artist": "아오쿠모 린",
+   "orig": "요네즈 켄시 Cover",
+   "members": [
+    "아오쿠모 린"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "사신 (요네즈 켄시) / 아오쿠모 린(Aokumo Rin) Cover"
+  },
+  {
+   "id": "Qi_JLmXBFFo",
+   "title": "불가행력",
+   "artist": "아오쿠모 린",
+   "orig": "Vaundy Cover",
+   "members": [
+    "아오쿠모 린"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "불가행력 [不可幸力 / Vaundy ] / 아오쿠모 린 (Aokumo Rin) Cover"
+  },
+  {
+   "id": "ekINzN4PQmo",
+   "title": "아틀란티스 소녀",
+   "artist": "시라유키 히나",
+   "orig": "BoA Cover",
+   "members": [
+    "시라유키 히나"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "아틀란티스 소녀 (Atlantis Princess) | 시라유키 히나 Cover"
+  },
+  {
+   "id": "WykYeuqGxh8",
+   "title": "Melt (メルト)",
+   "artist": "시라유키 히나",
+   "orig": "supercell Cover",
+   "members": [
+    "시라유키 히나"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "Melt (メルト/supercell ) | 시라유키 히나 Cover"
+  },
+  {
+   "id": "m0Db3CAxzsE",
+   "title": "군청 (群青)",
+   "artist": "시라유키 히나",
+   "orig": "YOASOBI Cover",
+   "members": [
+    "시라유키 히나"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "YOASOBI - 군청(群青) | 시라유키 히나 Cover"
+  },
+  {
+   "id": "NAu_CVmP-bw",
+   "title": "바다의 유령",
+   "artist": "시라유키 히나",
+   "orig": "요네즈 켄시 Cover",
+   "members": [
+    "시라유키 히나"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "바다의 유령 (海の幽霊) - Kenshi Yonezu | 시라유키 히나 Cover"
+  },
+  {
+   "id": "DHG3s8GF1DM",
+   "title": "Stellar Stellar",
+   "artist": "아카네 리제",
+   "orig": "호시마치 스이세이 Cover",
+   "members": [
+    "아카네 리제"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "Stellar Stellar - [星街すいせい] ㅣ아카네 리제(Akane Lize) 【COVER】"
+  },
+  {
+   "id": "_t4OxKtCHrg",
+   "title": "무대에 서서 (舞台に立って)",
+   "artist": "아카네 리제",
+   "orig": "YOASOBI Cover",
+   "members": [
+    "아카네 리제"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "舞台に立って(무대에 서서) - YOASOBIㅣ아카네 리제(Akane Lize) 【COVER】"
+  },
+  {
+   "id": "rRvumOvx21Y",
+   "title": "케세라세라",
+   "artist": "아카네 리제",
+   "orig": "Mrs. GREEN APPLE Cover",
+   "members": [
+    "아카네 리제"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "케세라세라 [Mrs. GREEN APPLE - ケセラセラ] ㅣ아카네 리제(Akane Lize) 【COVER】"
+  },
+  {
+   "id": "L-pn_xrqQkQ",
+   "title": "Hollowness",
+   "artist": "아카네 리제",
+   "orig": "미나미 Cover",
+   "members": [
+    "아카네 리제"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "Hollowness - 「미나미 / 美波」ㅣ아카네 리제(Akane Lize) 【COVER】"
+  },
+  {
+   "id": "3Y7Ek6YSGPE",
+   "title": "청록",
+   "artist": "아카네 리제",
+   "orig": "It's Cover",
+   "members": [
+    "아카네 리제"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "청록[Blue Rock] - it'sㅣ아카네 리제(Akane Lize) 【COVER】"
+  },
+  {
+   "id": "SiBzI2htX2o",
+   "title": "구르는 바위, 네게 아침이 내린다",
+   "artist": "네네코 마시로",
+   "orig": "결속 밴드 Cover",
+   "members": [
+    "네네코 마시로"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "구르는 바위, 네게 아침이 내린다 [결속밴드 / 転がる岩、君に朝が降る] - 네네코 마시로 Cover"
+  },
+  {
+   "id": "f7uaxrWNIdE",
+   "title": "망상 아스파탐",
+   "artist": "네네코 마시로",
+   "orig": "picco Cover",
+   "members": [
+    "네네코 마시로"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "망상 아스파탐 妄想アスパルテーム |  네네코 마시로 Cover"
+  },
+  {
+   "id": "DvFUMLxvyvw",
+   "title": "댄스 로봇 댄스",
+   "artist": "네네코 마시로",
+   "orig": "NayutalieN Cover",
+   "members": [
+    "네네코 마시로"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "댄스 로봇 댄스 (ダンスロボットダンス) / 네네코 마시로 Cover"
+  },
+  {
+   "id": "YXIz7U42pgk",
+   "title": "논브레스 오블리주",
+   "artist": "하나코 나나",
+   "orig": "피노키오P Cover",
+   "members": [
+    "하나코 나나"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "논브레스 오블리주 [ノンブレス・オブリージュ / ピノキオピー ] / 하나코 나나 COVER"
+  },
+  {
+   "id": "gkmnG2pWzys",
+   "title": "희극 (喜劇)",
+   "artist": "하나코 나나",
+   "orig": "호시노 겐 Cover",
+   "members": [
+    "하나코 나나"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "희극 (Comedy) [喜劇 / 호시노 겐] / 하나코 나나 COVER"
+  },
+  {
+   "id": "IoBUWPQ3dwc",
+   "title": "One Last Kiss",
+   "artist": "하나코 나나",
+   "orig": "우타다 히카루 Cover",
+   "members": [
+    "하나코 나나"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "One Last Kiss - 『宇多田ヒカル, 신 에반게리온 극장판  𝄇  OST / 하나코 나나 COVER"
+  },
+  {
+   "id": "lZHyUw7LWSw",
+   "title": "수평선 (水平線)",
+   "artist": "하나코 나나",
+   "orig": "back number Cover",
+   "members": [
+    "하나코 나나"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "수평선 (水平線, back number) / 하나코 나나 COVER"
+  },
+  {
+   "id": "zQp6ZZAT6ew",
+   "title": "mosi mosi?",
+   "artist": "텐코 시부키",
+   "orig": "楽音 Cover",
+   "members": [
+    "텐코 시부키"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "mosi mosi? (楽音 / 사사네)  / 텐코 시부키(Tenko Shibuki) cover"
+  },
+  {
+   "id": "bJqdy8925Oc",
+   "title": "생명에게 미움받고 있어",
+   "artist": "텐코 시부키",
+   "orig": "칸자키 이오리 Cover",
+   "members": [
+    "텐코 시부키"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "생명에게 미움받고 있어 (命に嫌われている。) / 텐코 시부키(Tenko Shibuki) cover"
+  },
+  {
+   "id": "I8hFyN32Ysk",
+   "title": "DAYBREAK FRONTLINE",
+   "artist": "텐코 시부키",
+   "orig": "Orangestar Cover",
+   "members": [
+    "텐코 시부키"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "DAYBREAK FRONTLINE / 텐코 시부키(Tenko Shibuki) cover"
+  },
+  {
+   "id": "xwuVYaJYERo",
+   "title": "나에게 꽃다발",
+   "artist": "텐코 시부키",
+   "orig": "Ado Cover",
+   "members": [
+    "텐코 시부키"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "나에게 꽃다발 [わたしに花束 - Ado] / 텐코 시부키(Tenko Shibuki) cover"
+  },
+  {
+   "id": "8shKFjkHabo",
+   "title": "푸른 산호초",
+   "artist": "사키하네 후야",
+   "orig": "마츠다 세이코 Cover",
+   "members": [
+    "사키하네 후야"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "푸른 산호초(青い珊瑚礁) - 松田 聖子 l 사키하네 후야(Sakihane Huya) Cover"
+  },
+  {
+   "id": "VITNdv2ZywY",
+   "title": "Booo!",
+   "artist": "사키하네 후야",
+   "orig": "TOKOTOKO Cover",
+   "members": [
+    "사키하네 후야"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "Booo! - TOKOTOKO l 사키하네 후야(Sakihane Huya) Cover"
+  },
+  {
+   "id": "eeIMg68ug9Y",
+   "title": "별자리가 될 수 있다면",
+   "artist": "사키하네 후야",
+   "orig": "결속 밴드 Cover",
+   "members": [
+    "사키하네 후야"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "별자리가 될 수 있다면 (星座になれたら) l 사키하네 후야(Sakihane Huya) Cover"
+  },
+  {
+   "id": "yuxa6o1_scc",
+   "title": "라일락 (ライラック)",
+   "artist": "유즈하 리코",
+   "orig": "Mrs. GREEN APPLE Cover",
+   "members": [
+    "유즈하 리코"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "라일락[ライラック] - Mrs. GREEN APPLE / 유즈하 리코 (Yuzuha Riko) cover"
+  },
+  {
+   "id": "lBtlpVXmbYY",
+   "title": "밤을 달리다 (夜に駆ける)",
+   "artist": "유즈하 리코",
+   "orig": "YOASOBI Cover",
+   "members": [
+    "유즈하 리코"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "밤을 달리다 夜に駆ける - YOASOBI / 유즈하 리코 Yuzuha Riko cover"
+  },
+  {
+   "id": "blFr5w6o2jQ",
+   "title": "아이와 나의 바다",
+   "artist": "유즈하 리코",
+   "orig": "아이유 Cover",
+   "members": [
+    "유즈하 리코"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "아이와 나의 바다 [My sea / 아이유 IU] / 유즈하 리코 Yuzuha Riko cover"
+  },
+  {
+   "id": "cWnykOC5b_c",
+   "title": "포니 (フォニイ)",
+   "artist": "유즈하 리코",
+   "orig": "ツミキ Cover",
+   "members": [
+    "유즈하 리코"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "phony [포니 / ツミキ] / 유즈하 리코 Yuzuha Riko cover"
+  },
+  {
+   "id": "eYaX9aDtlmA",
+   "title": "목마름을 외치다",
+   "artist": "유즈하 리코",
+   "orig": "미나미 Cover",
+   "members": [
+    "유즈하 리코"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "목마름을 외치다 (美波 - カワキヲアメク) / 유즈하 리코 (Yuzuha Riko) cover"
+  },
+  {
+   "id": "kNzGpNEdBqw",
+   "title": "오버라이드",
+   "artist": "아야츠노 유니",
+   "orig": "요시다 요세 Cover",
+   "members": [
+    "아야츠노 유니"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "오버라이드 「オーバーライド / 吉田夜世」 - 아야츠노 유니 Cover"
+  },
+  {
+   "id": "DeXGjW0baLo",
+   "title": "Lilac (ライラック)",
+   "artist": "아야츠노 유니",
+   "orig": "Mrs. GREEN APPLE Cover",
+   "members": [
+    "아야츠노 유니"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "Lilac 「ライラック」 (Mrs. GREEN APPLE) - 아야츠노 유니 Cover"
+  },
+  {
+   "id": "bRa_zAaaCCE",
+   "title": "오네가이 달링",
+   "artist": "아야츠노 유니",
+   "orig": "나나호시 관현악단 Cover",
+   "members": [
+    "아야츠노 유니"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "오네가이 달링 「おねがいダーリン」 (ONE - ナナホシ管弦楽団) - 아야츠노 유니 Cover"
+  },
+  {
+   "id": "vPFzWl54pt0",
+   "title": "참생활 (真生活)",
+   "artist": "아야츠노 유니",
+   "orig": "KAKASHI Cover",
+   "members": [
+    "아야츠노 유니"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "참생활 「真生活」 (KAKASHI) - 아야츠노 유니 Cover"
+  },
+  {
+   "id": "MZNKiadMo3U",
+   "title": "제육감 (第六感)",
+   "artist": "시즈키 토아",
+   "orig": "Reol Cover",
+   "members": [
+    "시즈키 토아"
+   ],
+   "themes": [
+    "cover",
+    "hype"
+   ],
+   "yt": "제육감 [第六感 l Reol] / 시즈키 토아(Shizuki Toa) Cover"
+  },
+  {
+   "id": "ouKcRBeyKbk",
+   "title": "유령이 되고 싶어",
+   "artist": "하나요 히요리",
+   "orig": "유이카 Cover",
+   "members": [
+    "하나요 히요리"
+   ],
+   "themes": [
+    "cover",
+    "night"
+   ],
+   "yt": "유령이 되고싶어 [ゆうれいになりたい / 유이카] / 하나요 히요리 (Hanayo Hiyori) Cover"
+  },
+  {
+   "id": "iAoU1UGPoXc",
+   "title": "호랑풍류가",
+   "artist": "코가네 랑",
+   "orig": "나와 호랑이님 OST Cover",
+   "members": [
+    "코가네 랑"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "호랑풍류가 [나와 호랑이님 OST] / 코가네 랑 (Cogane Rang) Cover"
+  },
+  {
+   "id": "rKQptWhAvO0",
+   "title": "도쿄 테디베어 (東京テディベア)",
+   "artist": "토키노 메리",
+   "orig": "Neru Cover",
+   "members": [
+    "토키노 메리"
+   ],
+   "themes": [
+    "cover"
+   ],
+   "yt": "도쿄 테디베어 [東京テディベア l Neru] / 토키노 메리 (Tokino Mary) Cover"
+  },
+  {
+   "id": "3qRN6mQJ4K4",
+   "title": "야화 (Night Flower)",
+   "artist": "아라하시 타비 · 하나코 나나",
+   "orig": "안예은 Cover",
+   "members": [
+    "아라하시 타비",
+    "하나코 나나"
+   ],
+   "themes": [
+    "cover",
+    "group",
+    "night"
+   ],
+   "yt": "야화(Night Flower)ㅣ아라하시 타비 x 하나코 나나 「COVER」"
+  },
+  {
+   "id": "CmaLZo-DTlU",
+   "title": "さよーならまたいつか！",
+   "artist": "네네코 마시로 · 아라하시 타비",
+   "orig": "요네즈 켄시 Cover",
+   "members": [
+    "네네코 마시로",
+    "아라하시 타비"
+   ],
+   "themes": [
+    "cover",
+    "group",
+    "hype"
+   ],
+   "yt": "さよーならまたいつか！(안녕, 또 언젠가!) / 아라하시 타비 x 네네코 마시로 Cover"
+  },
+  {
+   "id": "Qngf5HNfl6Q",
+   "title": "소녀레이 (少女レイ)",
+   "artist": "시라유키 히나 · 유즈하 리코",
+   "orig": "みきとP Cover",
+   "members": [
+    "시라유키 히나",
+    "유즈하 리코"
+   ],
+   "themes": [
+    "cover",
+    "group",
+    "hype"
+   ],
+   "yt": "소녀레이(少女レイ) - みきとP | 시라유키 히나 x 유즈하 리코 Cover"
+  },
+  {
+   "id": "yitS4QCqCdU",
+   "title": "Joker",
+   "artist": "하나코 나나 · 시라유키 히나",
+   "orig": "BIG Naughty Cover",
+   "members": [
+    "하나코 나나",
+    "시라유키 히나"
+   ],
+   "themes": [
+    "cover",
+    "group"
+   ],
+   "yt": "BIG Naughty (서동현) - Joker (Feat. JAMIE) | 하나코 나나 x 시라유키 히나 Cover"
+  },
+  {
+   "id": "EIii4EXsfsU",
+   "title": "JANE DOE",
+   "artist": "시라유키 히나 · 아오쿠모 린",
+   "orig": "요네즈 켄시 × 우타다 히카루 Cover",
+   "members": [
+    "시라유키 히나",
+    "아오쿠모 린"
+   ],
+   "themes": [
+    "cover",
+    "group",
+    "night"
+   ],
+   "yt": "JANE DOE (Kenshi Yonezu, Hikaru Utada) | 시라유키 히나 x 아오쿠모 린 Cover"
+  },
+  {
+   "id": "hGzklPRul4w",
+   "title": "セカイ (SEKAI)",
+   "artist": "STELLIVE",
+   "orig": "DECO*27 × kemu Cover",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "cover",
+    "group",
+    "hype"
+   ],
+   "yt": "セカイ(SEKAI) / 스텔라이브(StelLive) cover"
+  },
+  {
+   "id": "5kTp7SQCR_Y",
+   "title": "Tell Your World",
+   "artist": "STELLIVE",
+   "orig": "kz(livetune) Cover",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "cover",
+    "group",
+    "hype"
+   ],
+   "yt": "STELLIVE  | ' Tell Your World (Livetune) ' Cover"
+  },
+  {
+   "id": "6mVByQMyxdY",
+   "title": "추억의 투니버스 메들리",
+   "artist": "STELLIVE",
+   "orig": "STELLIVE 메들리",
+   "members": [
+    "스텔라이브"
+   ],
+   "themes": [
+    "cover",
+    "group",
+    "hype"
+   ],
+   "yt": "그때 그 시절, 추억의 투니버스 메들리🎈 [StelLive🎀]"
+  }
+ ]
+}
