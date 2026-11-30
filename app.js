@@ -139,11 +139,11 @@
   }
   const esc = (str) => String(str).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  function markActive() {
+  function markActive(scroll = true) {
     [...el.songList.children].forEach((li) => {
       const on = li.dataset.id === state.currentId;
       li.classList.toggle('active', on);
-      if (on && !li.contains(document.activeElement)) {
+      if (on && scroll && !li.contains(document.activeElement)) {
         // keep scroll sane without yanking focus
         const r = li.getBoundingClientRect();
         if (r.top < 0 || r.bottom > window.innerHeight) li.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
@@ -254,8 +254,10 @@
       return;
     }
     if (!state.player) { playSong(state.currentId); return; }
-    const st = state.player.getPlayerState ? state.player.getPlayerState() : -1;
     const YT = window.YT;
+    const st = state.player.getPlayerState ? state.player.getPlayerState() : -1;
+    // 아직 아무 영상도 올리지 않은 상태(UNSTARTED/CUED)면 지금 곡을 새로 재생
+    if (st === -1 || st === YT.PlayerState.CUED || st === YT.PlayerState.ENDED) { playSong(state.currentId); return; }
     if (st === YT.PlayerState.PLAYING) state.player.pauseVideo();
     else state.player.playVideo();
   }
@@ -465,8 +467,13 @@
       el.statLine.textContent = `${state.songs.length}곡 · ${members.size}명 · 테마 ${Object.keys(THEME_META).length}가지`;
       if (data.updated) el.buildDate.textContent = data.updated;
       showNow(null);
-      // 첫 곡 썸네일을 미리 보여 주기 (재생은 클릭할 때)
-      if (state.songs[0]) el.art.src = thumb(state.songs[0].id, 'hqdefault');
+      // 첫 곡을 미리 선택해 두고, 재생은 사용자가 누를 때 시작
+      if (state.songs[0]) {
+        state.currentId = state.songs[0].id;
+        showNow(state.songs[0]);
+        el.artBadge.textContent = '대기 중';
+        markActive(false);
+      }
       // 플레이어 API는 미리 준비해 두되 영상은 로드하지 않음
       ensurePlayer().then((p) => {
         if (p && p.setVolume) p.setVolume(Number(el.volume.value) || 80);
