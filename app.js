@@ -694,7 +694,11 @@
   el.volume.addEventListener('input', () => {
     const v = Number(el.volume.value);
     storeVolume(v);
-    if (state.player && state.player.setVolume) state.player.setVolume(v);
+    const p = state.player;
+    if (!p || !p.setVolume) return;
+    p.setVolume(v);
+    if (v > 0) p.unMute?.();
+    else p.mute?.();
   });
   function syncVolumeUI(v) {
     state.lastVolume = v; state.muted = v === 0;
