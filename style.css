@@ -194,7 +194,7 @@ button{font-family:inherit}
 }
 @media (min-width:960px){
   .layout{grid-template-columns:392px minmax(0,1fr);gap:20px;padding:0 20px;align-items:start;margin-top:18px}
-  .player-card{position:sticky;top:16px}
+  .player-card{position:sticky;top:calc(var(--qs-h) + var(--qs-top) + 14px)}
 }
 
 /* ── player ── */
