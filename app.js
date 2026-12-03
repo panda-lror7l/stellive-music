@@ -17,6 +17,8 @@
     group: '단체·듀엣곡만', hype: '신나는 곡만', night: '새벽 감성만'
   };
   const BASE_TITLE = 'STELLIVE 테마별 플레이어 🎧';
+  const VOLUME_KEY = 'stellive-music-volume';
+  const DEFAULT_VOLUME = 80;
 
   const $ = (sel, root) => (root || document).querySelector(sel);
 
@@ -71,6 +73,28 @@
   const memberOf = (id) => state.members.find((m) => m.id === id) || null;
   const idxInQueue = (id) => state.queue.findIndex((s) => s.id === id);
   const esc = (str) => String(str).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  /* ── 음량 기억 ── */
+  function readVolume() {
+    try {
+      const raw = localStorage.getItem(VOLUME_KEY);
+      if (raw === null || raw === '') return DEFAULT_VOLUME;
+      const n = Math.round(Number(raw));
+      if (!Number.isFinite(n) || n < 0 || n > 100) return DEFAULT_VOLUME;
+      return n;
+    } catch (err) {
+      return DEFAULT_VOLUME;
+    }
+  }
+  function saveVolume(v) {
+    try { localStorage.setItem(VOLUME_KEY, String(v)); } catch (err) { /* 저장할 수 없는 환경이면 이번 세션만 적용 */ }
+  }
+  function applyVolume() {
+    const p = state.player;
+    if (!p || !p.setVolume) return;
+    p.setVolume(state.lastVolume);
+    if (state.muted) p.mute?.(); else p.unMute?.();
+  }
 
   /* ── 테마 · 최애 상징색 (스텔 노트와 같은 키를 쓴다) ── */
   const THEME_KEY = 'stellive-portal-theme';
@@ -410,7 +434,7 @@
           playsinline: 1, origin: location.origin, iv_load_policy: 3
         },
         events: {
-          onReady: () => { state.ready = true; resolve(p); },
+          onReady: () => { state.ready = true; applyVolume(); resolve(p); },
           onStateChange: onStateChange,
           onError: onError
         }
@@ -445,6 +469,7 @@
       const p = await ensurePlayer();
       if (opts.fromStart !== false) p.loadVideoById({ videoId: id });
       else p.playVideo();
+      applyVolume();
     } catch (err) {
       nudgeTap();
     }
@@ -671,19 +696,25 @@
     storeVolume(v);
     if (state.player && state.player.setVolume) state.player.setVolume(v);
   });
-  function storeVolume(v) {
+  function syncVolumeUI(v) {
     state.lastVolume = v; state.muted = v === 0;
     el.muteBtn.textContent = state.muted ? '🔇' : (v < 45 ? '🔉' : '🔊');
   }
+  function storeVolume(v) {
+    syncVolumeUI(v);
+    saveVolume(v);
+  }
   el.muteBtn.addEventListener('click', () => {
-    if (!state.player) return;
     if (state.muted) {
-      const v = state.lastVolume || 80;
-      el.volume.value = v; storeVolume(v);
-      state.player.unMute?.(); state.player.setVolume?.(v);
+      const v = state.lastVolume || DEFAULT_VOLUME;
+      el.volume.value = v;
+      storeVolume(v);
+      state.player?.unMute?.();
+      state.player?.setVolume?.(v);
     } else {
-      state.lastVolume = Number(el.volume.value) || 80;
-      state.player.mute?.(); state.muted = true; el.muteBtn.textContent = '🔇';
+      state.muted = true;
+      el.muteBtn.textContent = '🔇';
+      state.player?.mute?.();
     }
   });
 
@@ -781,6 +812,8 @@
 
   /* ── boot ── */
   document.body.classList.add('paused');
+  syncVolumeUI(readVolume());
+  el.volume.value = String(state.lastVolume);
   el.themeToggle.setAttribute('aria-pressed', String(mode() === 'light'));
   el.themeToggle.title = mode() === 'light' ? '라이트 테마 켜짐 · 다크로 바꾸기' : '다크 테마 켜짐 · 라이트로 바꾸기';
 
@@ -829,9 +862,7 @@
       }
       syncChips();
 
-      ensurePlayer().then((p) => {
-        if (p && p.setVolume) p.setVolume(Number(el.volume.value) || 80);
-      }).catch(() => { if (!state.deepLink) el.artBadge.textContent = '플레이어 준비 실패 · 새로고침 해 주세요'; });
+      ensurePlayer().then(() => { applyVolume(); }).catch(() => { if (!state.deepLink) el.artBadge.textContent = '플레이어 준비 실패 · 새로고침 해 주세요'; });
     })
     .catch((err) => {
       el.statLine.textContent = '곡 목록을 불러오지 못했어요';
