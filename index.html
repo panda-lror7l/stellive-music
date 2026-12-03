@@ -1,29 +1,68 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="dark">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>STELLIVE 테마별 플레이어 🎧</title>
-<meta name="description" content="스텔라이브(STELLIVE) 공식 유튜브 영상으로 듣는 팬 제작 미니 뮤직 플레이어. 오리지널곡·커버곡·단체곡을 테마와 멤버로 골라 들어요." />
-<meta name="theme-color" content="#0b0b14" />
+<meta name="description" content="스텔라이브(STELLIVE) 공식 유튜브 영상으로 듣는 팬 제작 미니 뮤직 플레이어. 멤버별 대표곡과 커버곡을 최애 색 테마로 골라 들어요." />
+<meta name="theme-color" content="#05060f" />
 <meta property="og:title" content="STELLIVE 테마별 플레이어 🎧" />
-<meta property="og:description" content="오리지널곡 · 커버곡 · 단체곡을 테마별로. 공식 유튜브 영상을 재생하는 팬 제작 플레이어." />
+<meta property="og:description" content="오리지널곡 · 커버곡 · 단체곡을 테마와 멤버로. 공식 유튜브 영상을 재생하는 팬 제작 플레이어." />
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://i.ytimg.com" />
-<link rel="stylesheet" href="style.css?v=4" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎧%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<link rel="stylesheet" href="style.css?v=5" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23a9e5ff'/%3E%3Cstop offset='.5' stop-color='%23ad97f3'/%3E%3Cstop offset='1' stop-color='%23f4a5c2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070a18'/%3E%3Cpath d='M32 10l5.2 14.8L52 30l-14.8 5.2L32 50l-5.2-14.8L12 30l14.8-5.2z' fill='url(%23g)'/%3E%3C/svg%3E" />
+<script>
+try {
+  var q = new URLSearchParams(location.search);
+  var theme = q.get('mode') || localStorage.getItem('stellive-portal-theme') ||
+    ((window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : '');
+  if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+  var fav = JSON.parse(localStorage.getItem('stellive-portal-fav') || 'null');
+  var mode = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+  if (fav && fav[mode]) {
+    var s = document.documentElement.style;
+    s.setProperty('--p1', fav[mode].p1);
+    s.setProperty('--p2', fav[mode].p2);
+    s.setProperty('--p3', fav[mode].p3);
+    s.setProperty('--accent', fav[mode].p2);
+    document.documentElement.setAttribute('data-fav', fav.id);
+  }
+} catch (e) {}
+</script>
 </head>
 <body>
-<div class="bg-blobs" aria-hidden="true">
-  <span class="blob b1"></span>
-  <span class="blob b2"></span>
-  <span class="blob b3"></span>
+<div class="sky" aria-hidden="true">
+  <span class="sky__nebula n1"></span>
+  <span class="sky__nebula n2"></span>
+  <span class="sky__nebula n3"></span>
+  <span class="sky__stars"></span>
 </div>
 
 <header class="site-header">
+  <div class="topbar">
+    <a class="back-link" href="https://panda-lror7l.github.io/stellive-portal/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
+      <span>스텔 노트</span>
+    </a>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="favBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="favSheet" title="최애 상징색 테마">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.3 0 1.9-.9 1.9-1.8 0-.9-.6-1.4-.6-2.2 0-1 .8-1.7 1.9-1.7H17a4 4 0 0 0 4-4C21 6.4 17 3 12 3z"/><circle cx="7.6" cy="11.4" r="1.3" fill="currentColor" stroke="none"/><circle cx="10.4" cy="7.3" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.1" cy="7.6" r="1.3" fill="currentColor" stroke="none"/></svg>
+      </button>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-pressed="false" title="다크 / 라이트 테마">
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor" stroke="none"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor" stroke="none"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+      </button>
+    </div>
+  </div>
+
   <div class="brand">
-    <span class="brand-mark">🎧</span>
-    <div>
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 2.6 14.3 9.2 20.9 11.5 14.3 13.8 12 20.4 9.7 13.8 3.1 11.5 9.7 9.2z" fill="currentColor"/></svg>
+    </span>
+    <div class="brand-text">
       <h1>STELLIVE <span>테마별 플레이어</span></h1>
       <p class="brand-sub">공식 유튜브 영상으로 듣는 팬 제작 미니 플레이어 · <span id="statLine">불러오는 중…</span></p>
     </div>
@@ -32,7 +71,12 @@
 
 <main class="layout">
   <!-- ─────────── PLAYER ─────────── -->
-  <section class="player-card glass" aria-label="플레이어">
+  <section class="player-card glass" id="playerCard" aria-label="플레이어">
+    <div class="deeplink-bar" id="deeplinkBar" hidden>
+      <span id="deeplinkText"></span>
+      <button id="deeplinkClear" type="button">전체 보기</button>
+    </div>
+
     <div class="video-shell" id="videoShell">
       <div id="playerMount"></div>
       <button class="video-close" id="videoClose" type="button" aria-label="영상 닫기">✕</button>
@@ -42,6 +86,9 @@
       <img id="art" class="art" src="https://i.ytimg.com/vi/G5tTozKJRD4/hqdefault.jpg" alt="" width="480" height="360" />
       <div class="art-glow" aria-hidden="true"></div>
       <div class="art-badge" id="artBadge">대기 중</div>
+      <button class="art-play" id="artPlay" type="button" aria-label="바로 재생">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor"/></svg>
+      </button>
     </div>
 
     <div class="now">
@@ -143,7 +190,7 @@
       <li class="guide-step">
         <span class="num" aria-hidden="true">2</span>
         <h3>멤버로 골라 듣기</h3>
-        <p><b>멤버</b> 칩을 누르면 그 멤버가 부른 곡만 모여요. 테마와 멤버를 동시에 걸 수도 있고, 검색창에 곡 제목이나 아티스트를 쳐도 돼요 (예: 여로, 사신, 하나코 나나). <b>이 목록 랜덤 재생</b>은 지금 걸러진 목록 안에서 무작위로 시작해요.</p>
+        <p><b>멤버</b> 칩을 누르면 그 멤버가 부른 곡만 모여요. <b>⭐ 대표곡</b> 표시가 있는 곡이 목록 맨 위로 와서 제일 먼저 들을 수 있어요. 테마와 멤버를 동시에 걸 수도 있고, 검색창에 곡 제목이나 아티스트를 쳐도 돼요 (예: 여로, 사신, 하나코 나나).</p>
       </li>
       <li class="guide-step">
         <span class="num" aria-hidden="true">3</span>
@@ -165,6 +212,16 @@
         <h3>진행 바 · 볼륨</h3>
         <p>가운데 진행 바를 클릭하거나 끌면 원하는 위치로 이동해요. 오른쪽 <b>🔊</b>를 누르면 음소거, 옆 슬라이더로 볼륨을 맞출 수 있어요.</p>
       </li>
+      <li class="guide-step">
+        <span class="num" aria-hidden="true">7</span>
+        <h3>내 최애 색으로 꾸미기</h3>
+        <p>오른쪽 위 <b>🎨</b>를 누르면 14명 멤버의 상징색 중 하나를 고를 수 있어요. 자매 사이트 <b>스텔 노트</b>와 같은 테마 설정을 쓰기 때문에, 한쪽에서 고른 색과 다크/라이트 설정이 이쪽에도 그대로 이어져요. 🌙 버튼은 다크 ↔ 라이트 전환이에요.</p>
+      </li>
+      <li class="guide-step">
+        <span class="num" aria-hidden="true">8</span>
+        <h3>링크 하나로 바로 듣기</h3>
+        <p>주소 뒤에 <b>?member=tabi</b>처럼 붙이면 그 멤버의 곡만, <b>?song=여로</b>처럼 붙이면 그 곡이 바로 선택된 채로 열려요. 열자마자 소리가 나지 않으면 앨범 아트 위 <b>▶</b>를 한 번 눌러 주세요. 친구에게 곡을 보내 줄 때도 이 링크를 쓰면 편해요.</p>
+      </li>
     </ol>
 
     <div class="guide-cols">
@@ -172,6 +229,7 @@
         <h3>📱 모바일 팁</h3>
         <ul>
           <li>영상 모드를 <b>끄면</b> 음악만 재생돼서 데이터와 배터리를 아껴요.</li>
+          <li>곡 목록을 내리면 화면 아래에 <b>작은 재생 바</b>가 떠요. 어디를 보고 있어도 재생·일시정지와 다음 곡을 누를 수 있어요.</li>
           <li>아이폰·안드로이드 브라우저는 화면을 끄거나 다른 앱으로 넘어가면 소리가 멈출 수 있어요(유튜브 재생 정책). <b>화면을 켜 둔 채로</b> 듣거나, 계속 듣고 싶은 곡은 <b>유튜브 원곡 보러가기</b>로 유튜브 앱에서 트는 게 편해요.</li>
           <li>브라우저 공유 메뉴의 <b>홈 화면에 추가</b>를 쓰면 앱처럼 한 번에 열 수 있어요.</li>
         </ul>
@@ -196,10 +254,42 @@
   </div>
 </section>
 
+<!-- ─────────── MINI PLAYER ─────────── -->
+<div class="mini" id="mini" hidden aria-label="미니 플레이어">
+  <img id="miniArt" class="mini-art" src="https://i.ytimg.com/vi/G5tTozKJRD4/mqdefault.jpg" alt="" width="96" height="54" />
+  <div class="mini-meta">
+    <b id="miniTitle">대기 중</b>
+    <span id="miniArtist">곡을 골라 주세요</span>
+  </div>
+  <button class="mini-btn" id="miniPlay" type="button" aria-label="재생">
+    <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor"/></svg>
+    <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="3.6" height="14" rx="1.2" fill="currentColor"/><rect x="13.4" y="5" width="3.6" height="14" rx="1.2" fill="currentColor"/></svg>
+  </button>
+  <button class="mini-btn" id="miniNext" type="button" aria-label="다음 곡">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14l11-7L6 5z" fill="currentColor"/><rect x="17.8" y="5" width="2.2" height="14" rx="1" fill="currentColor"/></svg>
+  </button>
+</div>
+
+<!-- ─────────── FAV SHEET ─────────── -->
+<div class="sheet-backdrop" id="favBackdrop" hidden></div>
+<div class="fav-sheet" id="favSheet" role="dialog" aria-modal="true" aria-labelledby="favTitle" hidden>
+  <div class="fav-head">
+    <h2 id="favTitle">🎨 최애 상징색</h2>
+    <button class="icon-btn" id="favClose" type="button" aria-label="닫기">✕</button>
+  </div>
+  <p class="fav-sub">고른 색은 <b>스텔 노트</b>와 함께 쓰여요. 언제든 <b>기본</b>으로 되돌릴 수 있어요.</p>
+  <div class="fav-grid" id="favGrid"></div>
+</div>
+
 <footer class="site-footer">
-  <p>Fan-made player · 모든 영상은 YouTube 공식 채널 업로드입니다 · <span id="buildDate">2026-12-01</span></p>
+  <p>Fan-made player · 모든 영상은 YouTube 공식 채널 업로드입니다 · <span id="buildDate">2026-12-03</span></p>
+  <p class="foot-links">
+    <a href="https://panda-lror7l.github.io/stellive-portal/">스텔 노트</a>
+    <a href="https://panda-lror7l.github.io/stellive-calendar/">일정 캘린더</a>
+    <a href="https://github.com/panda-lror7l/stellive-music" target="_blank" rel="noopener">GitHub</a>
+  </p>
 </footer>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

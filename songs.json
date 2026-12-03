@@ -1,6 +1,128 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "source": "STELLIVE official YouTube channels",
+ "members": [
+  {
+   "id": "tabi",
+   "name": "아라하시 타비",
+   "color": "#a9e5ff",
+   "unit": "유니버스",
+   "pick": "G5tTozKJRD4",
+   "cover": "Pgd_XVwBVU0"
+  },
+  {
+   "id": "rin",
+   "name": "아오쿠모 린",
+   "color": "#4d7dcd",
+   "unit": "클리셰",
+   "pick": "ZYSQLv_L26Y",
+   "cover": "QXUxnxoOIOI"
+  },
+  {
+   "id": "hina",
+   "name": "시라유키 히나",
+   "color": "#d0a382",
+   "unit": "유니버스",
+   "pick": "rQaluJS-Tc0",
+   "cover": "ekINzN4PQmo"
+  },
+  {
+   "id": "lize",
+   "name": "아카네 리제",
+   "color": "#7d3635",
+   "unit": "유니버스",
+   "pick": "3_0Ut2tlxLM",
+   "cover": "DHG3s8GF1DM"
+  },
+  {
+   "id": "mashiro",
+   "name": "네네코 마시로",
+   "color": "#540a0a",
+   "unit": "유니버스",
+   "pick": "_8uoathMY0A",
+   "cover": "SiBzI2htX2o"
+  },
+  {
+   "id": "nana",
+   "name": "하나코 나나",
+   "color": "#ff8ca1",
+   "unit": "클리셰",
+   "pick": "jvZRK7W7S9Y",
+   "cover": "gkmnG2pWzys"
+  },
+  {
+   "id": "shibuki",
+   "name": "텐코 시부키",
+   "color": "#d7c6e8",
+   "unit": "클리셰",
+   "pick": "nsZmnwC9ukE",
+   "cover": "I8hFyN32Ysk"
+  },
+  {
+   "id": "huya",
+   "name": "사키하네 후야",
+   "color": "#5c457f",
+   "unit": "에버리스",
+   "pick": "8shKFjkHabo",
+   "cover": "8shKFjkHabo"
+  },
+  {
+   "id": "riko",
+   "name": "유즈하 리코",
+   "color": "#8fe1b0",
+   "unit": "클리셰",
+   "pick": "P_oxx3_VpIY",
+   "cover": "lBtlpVXmbYY"
+  },
+  {
+   "id": "yuni",
+   "name": "아야츠노 유니",
+   "color": "#ad97f3",
+   "unit": "에버리스",
+   "pick": "pkypi5nXSYM",
+   "cover": "kNzGpNEdBqw"
+  },
+  {
+   "id": "toa",
+   "name": "시즈키 토아",
+   "color": "#9347a1",
+   "unit": "어비스",
+   "pick": "MZNKiadMo3U",
+   "cover": "MZNKiadMo3U"
+  },
+  {
+   "id": "hiyori",
+   "name": "하나요 히요리",
+   "color": "#f4a5c2",
+   "unit": "어비스",
+   "pick": "ouKcRBeyKbk",
+   "cover": "ouKcRBeyKbk"
+  },
+  {
+   "id": "rang",
+   "name": "코가네 랑",
+   "color": "#ffc14b",
+   "unit": "어비스",
+   "pick": "iAoU1UGPoXc",
+   "cover": "iAoU1UGPoXc"
+  },
+  {
+   "id": "mary",
+   "name": "토키노 메리",
+   "color": "#efd379",
+   "unit": "어비스",
+   "pick": "rKQptWhAvO0",
+   "cover": "rKQptWhAvO0"
+  },
+  {
+   "id": "stellive",
+   "name": "스텔라이브",
+   "color": "#ad97f3",
+   "unit": "단체",
+   "pick": "YcyDo-jp4YM",
+   "cover": "hGzklPRul4w"
+  }
+ ],
  "songs": [
   {
    "id": "G5tTozKJRD4",
@@ -14,7 +136,10 @@
     "original",
     "night"
    ],
-   "yt": "아라하시 타비 (Arahashi Tabi) | '여로'"
+   "yt": "아라하시 타비 (Arahashi Tabi) | '여로'",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "YcyDo-jp4YM",
@@ -28,7 +153,10 @@
     "original",
     "group"
    ],
-   "yt": "STELLIVE (스텔라이브) ‘Milky Way’ Music Video"
+   "yt": "STELLIVE (스텔라이브) ‘Milky Way’ Music Video",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "d6MyuSLx4pY",
@@ -43,7 +171,10 @@
     "group",
     "night"
    ],
-   "yt": "Starry Way"
+   "yt": "Starry Way",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "Jt6UCd7JhAA",
@@ -57,7 +188,10 @@
     "original",
     "group"
    ],
-   "yt": "스텔라이브 (StelLive) Universe | ‘Stars Align’"
+   "yt": "스텔라이브 (StelLive) Universe | ‘Stars Align’",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "v094-E3Pmtk",
@@ -72,7 +206,10 @@
     "group",
     "hype"
    ],
-   "yt": "스텔라이브 (StelLive) I 'STAR TRAIL (스타트레일)'"
+   "yt": "스텔라이브 (StelLive) I 'STAR TRAIL (스타트레일)'",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "m-rIYEw5uAs",
@@ -87,7 +224,10 @@
     "group",
     "hype"
    ],
-   "yt": "스텔라이브 (StelLive) | '히로인이 되고싶어'"
+   "yt": "스텔라이브 (StelLive) | '히로인이 되고싶어'",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "yiprl7-dU04",
@@ -102,7 +242,10 @@
     "group",
     "night"
    ],
-   "yt": "스텔라이브 (STELLIVE) Universe | '마음악보'"
+   "yt": "스텔라이브 (STELLIVE) Universe | '마음악보'",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "XR81lQrRceg",
@@ -116,7 +259,10 @@
     "original",
     "group"
    ],
-   "yt": "스텔라이브 (StelLive) Cliché | '유성우'"
+   "yt": "스텔라이브 (StelLive) Cliché | '유성우'",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "GN-rdF8tEpU",
@@ -131,7 +277,10 @@
     "group",
     "night"
    ],
-   "yt": "스텔라이브 (StelLive) Cliché | ‘Our Tales’"
+   "yt": "스텔라이브 (StelLive) Cliché | ‘Our Tales’",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "ZYSQLv_L26Y",
@@ -145,7 +294,10 @@
     "original",
     "hype"
    ],
-   "yt": "아오쿠모 린(Aokumo Rin) | 'Maid My Way'"
+   "yt": "아오쿠모 린(Aokumo Rin) | 'Maid My Way'",
+   "memberIds": [
+    "rin"
+   ]
   },
   {
    "id": "jvZRK7W7S9Y",
@@ -158,7 +310,10 @@
    "themes": [
     "original"
    ],
-   "yt": "하나코 나나(Hanako Nana) | 'Hush Trap'"
+   "yt": "하나코 나나(Hanako Nana) | 'Hush Trap'",
+   "memberIds": [
+    "nana"
+   ]
   },
   {
    "id": "nsZmnwC9ukE",
@@ -172,7 +327,10 @@
     "original",
     "hype"
    ],
-   "yt": "텐코 시부키(Tenko Shibuki) | 베리베리스트로베리 'Berry Verry Strawberry'"
+   "yt": "텐코 시부키(Tenko Shibuki) | 베리베리스트로베리 'Berry Verry Strawberry'",
+   "memberIds": [
+    "shibuki"
+   ]
   },
   {
    "id": "P_oxx3_VpIY",
@@ -186,7 +344,10 @@
     "original",
     "hype"
    ],
-   "yt": "유즈하 리코(Yuzuha Riko) | '악당주의보'"
+   "yt": "유즈하 리코(Yuzuha Riko) | '악당주의보'",
+   "memberIds": [
+    "riko"
+   ]
   },
   {
    "id": "_8uoathMY0A",
@@ -200,7 +361,10 @@
     "original",
     "night"
    ],
-   "yt": "네네코 마시로(Neneko Mashiro) | ‘봄꿈’"
+   "yt": "네네코 마시로(Neneko Mashiro) | ‘봄꿈’",
+   "memberIds": [
+    "mashiro"
+   ]
   },
   {
    "id": "3_0Ut2tlxLM",
@@ -214,7 +378,10 @@
     "original",
     "hype"
    ],
-   "yt": "아카네 리제(Akane Lize) | ‘Festa!’"
+   "yt": "아카네 리제(Akane Lize) | ‘Festa!’",
+   "memberIds": [
+    "lize"
+   ]
   },
   {
    "id": "rQaluJS-Tc0",
@@ -228,7 +395,10 @@
     "original",
     "night"
    ],
-   "yt": "시라유키 히나(Shirayuki Hina) | ‘하나(夏拏)’"
+   "yt": "시라유키 히나(Shirayuki Hina) | ‘하나(夏拏)’",
+   "memberIds": [
+    "hina"
+   ]
   },
   {
    "id": "pkypi5nXSYM",
@@ -242,7 +412,10 @@
     "original",
     "hype"
    ],
-   "yt": "아야츠노 유니 ( Ayatsuno Yuni ) | ‘내꺼 하는 법’ Music Video"
+   "yt": "아야츠노 유니 ( Ayatsuno Yuni ) | ‘내꺼 하는 법’ Music Video",
+   "memberIds": [
+    "yuni"
+   ]
   },
   {
    "id": "R_RAWjqdgTs",
@@ -256,7 +429,10 @@
     "original",
     "hype"
    ],
-   "yt": "아야츠노 유니 ( Ayatsuno Yuni ) | ‘SUPADOPA’ Music Video"
+   "yt": "아야츠노 유니 ( Ayatsuno Yuni ) | ‘SUPADOPA’ Music Video",
+   "memberIds": [
+    "yuni"
+   ]
   },
   {
    "id": "uTj88854gZ0",
@@ -272,7 +448,11 @@
     "group",
     "night"
    ],
-   "yt": "시라유키 히나 X 네네코 마시로 | ‘Dear my fairy’"
+   "yt": "시라유키 히나 X 네네코 마시로 | ‘Dear my fairy’",
+   "memberIds": [
+    "hina",
+    "mashiro"
+   ]
   },
   {
    "id": "5j8voUwxzmU",
@@ -286,7 +466,10 @@
     "cover",
     "night"
    ],
-   "yt": "낮에 뜨는 달 ( 안예은 ) / 아라하시 타비 Cover"
+   "yt": "낮에 뜨는 달 ( 안예은 ) / 아라하시 타비 Cover",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "HBoqsgRoDw4",
@@ -300,7 +483,10 @@
     "cover",
     "night"
    ],
-   "yt": "첫사랑 ( 백아 ) / 아라하시 타비 Cover"
+   "yt": "첫사랑 ( 백아 ) / 아라하시 타비 Cover",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "Pgd_XVwBVU0",
@@ -313,7 +499,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "死神(사신) / 아라하시 타비 Cover"
+   "yt": "死神(사신) / 아라하시 타비 Cover",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "gGQqeRJub3E",
@@ -327,7 +516,10 @@
     "cover",
     "hype"
    ],
-   "yt": "HERO (LUCY) / 아라하시 타비 Cover"
+   "yt": "HERO (LUCY) / 아라하시 타비 Cover",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "1HCo6-YL9AY",
@@ -341,7 +533,10 @@
     "cover",
     "night"
    ],
-   "yt": "Ref:rain - Aimerㅣ아라하시 타비(Arahashi Tabi) 「COVER」"
+   "yt": "Ref:rain - Aimerㅣ아라하시 타비(Arahashi Tabi) 「COVER」",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "uBtFoUXR9Qc",
@@ -355,7 +550,10 @@
     "cover",
     "night"
    ],
-   "yt": "물떼새[ヨルシカ - 千鳥]ㅣ아라하시 타비 Cover"
+   "yt": "물떼새[ヨルシカ - 千鳥]ㅣ아라하시 타비 Cover",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "nwqIoe_3zbE",
@@ -369,7 +567,10 @@
     "cover",
     "hype"
    ],
-   "yt": "High Hopes - Panic! At The Discoㅣ아라하시 타비 Cover"
+   "yt": "High Hopes - Panic! At The Discoㅣ아라하시 타비 Cover",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "PybjJ4CUDF8",
@@ -383,7 +584,10 @@
     "cover",
     "hype"
    ],
-   "yt": "BE SOMEBODY (육성재) / 아라하시 타비 Cover"
+   "yt": "BE SOMEBODY (육성재) / 아라하시 타비 Cover",
+   "memberIds": [
+    "tabi"
+   ]
   },
   {
    "id": "9S3if_u5n_Q",
@@ -396,7 +600,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "소녀레이 [みきとP 『 少女レイ』] / 아오쿠모 린(Aokumo Rin) Cover"
+   "yt": "소녀레이 [みきとP 『 少女レイ』] / 아오쿠모 린(Aokumo Rin) Cover",
+   "memberIds": [
+    "rin"
+   ]
   },
   {
    "id": "5rQSMZLi5z4",
@@ -410,7 +617,10 @@
     "cover",
     "night"
    ],
-   "yt": "아이네 클라이네 (アイネクライネ : 요네즈 켄시) / 아오쿠모 린(Aokumo Rin) Cover"
+   "yt": "아이네 클라이네 (アイネクライネ : 요네즈 켄시) / 아오쿠모 린(Aokumo Rin) Cover",
+   "memberIds": [
+    "rin"
+   ]
   },
   {
    "id": "QXUxnxoOIOI",
@@ -424,7 +634,10 @@
     "cover",
     "hype"
    ],
-   "yt": "AIZO [King Gnu] / 아오쿠모 린(Aokumo Rin) Cover"
+   "yt": "AIZO [King Gnu] / 아오쿠모 린(Aokumo Rin) Cover",
+   "memberIds": [
+    "rin"
+   ]
   },
   {
    "id": "jyU6GkzD2CA",
@@ -437,7 +650,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "사신 (요네즈 켄시) / 아오쿠모 린(Aokumo Rin) Cover"
+   "yt": "사신 (요네즈 켄시) / 아오쿠모 린(Aokumo Rin) Cover",
+   "memberIds": [
+    "rin"
+   ]
   },
   {
    "id": "Qi_JLmXBFFo",
@@ -450,7 +666,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "불가행력 [不可幸力 / Vaundy ] / 아오쿠모 린 (Aokumo Rin) Cover"
+   "yt": "불가행력 [不可幸力 / Vaundy ] / 아오쿠모 린 (Aokumo Rin) Cover",
+   "memberIds": [
+    "rin"
+   ]
   },
   {
    "id": "ekINzN4PQmo",
@@ -464,7 +683,10 @@
     "cover",
     "hype"
    ],
-   "yt": "아틀란티스 소녀 (Atlantis Princess) | 시라유키 히나 Cover"
+   "yt": "아틀란티스 소녀 (Atlantis Princess) | 시라유키 히나 Cover",
+   "memberIds": [
+    "hina"
+   ]
   },
   {
    "id": "WykYeuqGxh8",
@@ -478,7 +700,10 @@
     "cover",
     "night"
    ],
-   "yt": "Melt (メルト/supercell ) | 시라유키 히나 Cover"
+   "yt": "Melt (メルト/supercell ) | 시라유키 히나 Cover",
+   "memberIds": [
+    "hina"
+   ]
   },
   {
    "id": "m0Db3CAxzsE",
@@ -491,7 +716,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "YOASOBI - 군청(群青) | 시라유키 히나 Cover"
+   "yt": "YOASOBI - 군청(群青) | 시라유키 히나 Cover",
+   "memberIds": [
+    "hina"
+   ]
   },
   {
    "id": "NAu_CVmP-bw",
@@ -505,7 +733,10 @@
     "cover",
     "night"
    ],
-   "yt": "바다의 유령 (海の幽霊) - Kenshi Yonezu | 시라유키 히나 Cover"
+   "yt": "바다의 유령 (海の幽霊) - Kenshi Yonezu | 시라유키 히나 Cover",
+   "memberIds": [
+    "hina"
+   ]
   },
   {
    "id": "DHG3s8GF1DM",
@@ -519,7 +750,10 @@
     "cover",
     "hype"
    ],
-   "yt": "Stellar Stellar - [星街すいせい] ㅣ아카네 리제(Akane Lize) 【COVER】"
+   "yt": "Stellar Stellar - [星街すいせい] ㅣ아카네 리제(Akane Lize) 【COVER】",
+   "memberIds": [
+    "lize"
+   ]
   },
   {
    "id": "_t4OxKtCHrg",
@@ -533,7 +767,10 @@
     "cover",
     "night"
    ],
-   "yt": "舞台に立って(무대에 서서) - YOASOBIㅣ아카네 리제(Akane Lize) 【COVER】"
+   "yt": "舞台に立って(무대에 서서) - YOASOBIㅣ아카네 리제(Akane Lize) 【COVER】",
+   "memberIds": [
+    "lize"
+   ]
   },
   {
    "id": "rRvumOvx21Y",
@@ -546,7 +783,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "케세라세라 [Mrs. GREEN APPLE - ケセラセラ] ㅣ아카네 리제(Akane Lize) 【COVER】"
+   "yt": "케세라세라 [Mrs. GREEN APPLE - ケセラセラ] ㅣ아카네 리제(Akane Lize) 【COVER】",
+   "memberIds": [
+    "lize"
+   ]
   },
   {
    "id": "L-pn_xrqQkQ",
@@ -560,7 +800,10 @@
     "cover",
     "night"
    ],
-   "yt": "Hollowness - 「미나미 / 美波」ㅣ아카네 리제(Akane Lize) 【COVER】"
+   "yt": "Hollowness - 「미나미 / 美波」ㅣ아카네 리제(Akane Lize) 【COVER】",
+   "memberIds": [
+    "lize"
+   ]
   },
   {
    "id": "3Y7Ek6YSGPE",
@@ -574,7 +817,10 @@
     "cover",
     "night"
    ],
-   "yt": "청록[Blue Rock] - it'sㅣ아카네 리제(Akane Lize) 【COVER】"
+   "yt": "청록[Blue Rock] - it'sㅣ아카네 리제(Akane Lize) 【COVER】",
+   "memberIds": [
+    "lize"
+   ]
   },
   {
    "id": "SiBzI2htX2o",
@@ -588,7 +834,10 @@
     "cover",
     "night"
    ],
-   "yt": "구르는 바위, 네게 아침이 내린다 [결속밴드 / 転がる岩、君に朝が降る] - 네네코 마시로 Cover"
+   "yt": "구르는 바위, 네게 아침이 내린다 [결속밴드 / 転がる岩、君に朝が降る] - 네네코 마시로 Cover",
+   "memberIds": [
+    "mashiro"
+   ]
   },
   {
    "id": "f7uaxrWNIdE",
@@ -601,7 +850,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "망상 아스파탐 妄想アスパルテーム |  네네코 마시로 Cover"
+   "yt": "망상 아스파탐 妄想アスパルテーム |  네네코 마시로 Cover",
+   "memberIds": [
+    "mashiro"
+   ]
   },
   {
    "id": "DvFUMLxvyvw",
@@ -615,7 +867,10 @@
     "cover",
     "hype"
    ],
-   "yt": "댄스 로봇 댄스 (ダンスロボットダンス) / 네네코 마시로 Cover"
+   "yt": "댄스 로봇 댄스 (ダンスロボットダンス) / 네네코 마시로 Cover",
+   "memberIds": [
+    "mashiro"
+   ]
   },
   {
    "id": "YXIz7U42pgk",
@@ -629,7 +884,10 @@
     "cover",
     "hype"
    ],
-   "yt": "논브레스 오블리주 [ノンブレス・オブリージュ / ピノキオピー ] / 하나코 나나 COVER"
+   "yt": "논브레스 오블리주 [ノンブレス・オブリージュ / ピノキオピー ] / 하나코 나나 COVER",
+   "memberIds": [
+    "nana"
+   ]
   },
   {
    "id": "gkmnG2pWzys",
@@ -642,7 +900,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "희극 (Comedy) [喜劇 / 호시노 겐] / 하나코 나나 COVER"
+   "yt": "희극 (Comedy) [喜劇 / 호시노 겐] / 하나코 나나 COVER",
+   "memberIds": [
+    "nana"
+   ]
   },
   {
    "id": "IoBUWPQ3dwc",
@@ -656,7 +917,10 @@
     "cover",
     "night"
    ],
-   "yt": "One Last Kiss - 『宇多田ヒカル, 신 에반게리온 극장판  𝄇  OST / 하나코 나나 COVER"
+   "yt": "One Last Kiss - 『宇多田ヒカル, 신 에반게리온 극장판  𝄇  OST / 하나코 나나 COVER",
+   "memberIds": [
+    "nana"
+   ]
   },
   {
    "id": "lZHyUw7LWSw",
@@ -670,7 +934,10 @@
     "cover",
     "night"
    ],
-   "yt": "수평선 (水平線, back number) / 하나코 나나 COVER"
+   "yt": "수평선 (水平線, back number) / 하나코 나나 COVER",
+   "memberIds": [
+    "nana"
+   ]
   },
   {
    "id": "zQp6ZZAT6ew",
@@ -683,7 +950,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "mosi mosi? (楽音 / 사사네)  / 텐코 시부키(Tenko Shibuki) cover"
+   "yt": "mosi mosi? (楽音 / 사사네)  / 텐코 시부키(Tenko Shibuki) cover",
+   "memberIds": [
+    "shibuki"
+   ]
   },
   {
    "id": "bJqdy8925Oc",
@@ -697,7 +967,10 @@
     "cover",
     "hype"
    ],
-   "yt": "생명에게 미움받고 있어 (命に嫌われている。) / 텐코 시부키(Tenko Shibuki) cover"
+   "yt": "생명에게 미움받고 있어 (命に嫌われている。) / 텐코 시부키(Tenko Shibuki) cover",
+   "memberIds": [
+    "shibuki"
+   ]
   },
   {
    "id": "I8hFyN32Ysk",
@@ -711,7 +984,10 @@
     "cover",
     "hype"
    ],
-   "yt": "DAYBREAK FRONTLINE / 텐코 시부키(Tenko Shibuki) cover"
+   "yt": "DAYBREAK FRONTLINE / 텐코 시부키(Tenko Shibuki) cover",
+   "memberIds": [
+    "shibuki"
+   ]
   },
   {
    "id": "xwuVYaJYERo",
@@ -724,7 +1000,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "나에게 꽃다발 [わたしに花束 - Ado] / 텐코 시부키(Tenko Shibuki) cover"
+   "yt": "나에게 꽃다발 [わたしに花束 - Ado] / 텐코 시부키(Tenko Shibuki) cover",
+   "memberIds": [
+    "shibuki"
+   ]
   },
   {
    "id": "8shKFjkHabo",
@@ -738,7 +1017,10 @@
     "cover",
     "night"
    ],
-   "yt": "푸른 산호초(青い珊瑚礁) - 松田 聖子 l 사키하네 후야(Sakihane Huya) Cover"
+   "yt": "푸른 산호초(青い珊瑚礁) - 松田 聖子 l 사키하네 후야(Sakihane Huya) Cover",
+   "memberIds": [
+    "huya"
+   ]
   },
   {
    "id": "VITNdv2ZywY",
@@ -752,7 +1034,10 @@
     "cover",
     "hype"
    ],
-   "yt": "Booo! - TOKOTOKO l 사키하네 후야(Sakihane Huya) Cover"
+   "yt": "Booo! - TOKOTOKO l 사키하네 후야(Sakihane Huya) Cover",
+   "memberIds": [
+    "huya"
+   ]
   },
   {
    "id": "eeIMg68ug9Y",
@@ -766,7 +1051,10 @@
     "cover",
     "hype"
    ],
-   "yt": "별자리가 될 수 있다면 (星座になれたら) l 사키하네 후야(Sakihane Huya) Cover"
+   "yt": "별자리가 될 수 있다면 (星座になれたら) l 사키하네 후야(Sakihane Huya) Cover",
+   "memberIds": [
+    "huya"
+   ]
   },
   {
    "id": "yuxa6o1_scc",
@@ -780,7 +1068,10 @@
     "cover",
     "hype"
    ],
-   "yt": "라일락[ライラック] - Mrs. GREEN APPLE / 유즈하 리코 (Yuzuha Riko) cover"
+   "yt": "라일락[ライラック] - Mrs. GREEN APPLE / 유즈하 리코 (Yuzuha Riko) cover",
+   "memberIds": [
+    "riko"
+   ]
   },
   {
    "id": "lBtlpVXmbYY",
@@ -794,7 +1085,10 @@
     "cover",
     "hype"
    ],
-   "yt": "밤을 달리다 夜に駆ける - YOASOBI / 유즈하 리코 Yuzuha Riko cover"
+   "yt": "밤을 달리다 夜に駆ける - YOASOBI / 유즈하 리코 Yuzuha Riko cover",
+   "memberIds": [
+    "riko"
+   ]
   },
   {
    "id": "blFr5w6o2jQ",
@@ -808,7 +1102,10 @@
     "cover",
     "night"
    ],
-   "yt": "아이와 나의 바다 [My sea / 아이유 IU] / 유즈하 리코 Yuzuha Riko cover"
+   "yt": "아이와 나의 바다 [My sea / 아이유 IU] / 유즈하 리코 Yuzuha Riko cover",
+   "memberIds": [
+    "riko"
+   ]
   },
   {
    "id": "cWnykOC5b_c",
@@ -822,7 +1119,10 @@
     "cover",
     "hype"
    ],
-   "yt": "phony [포니 / ツミキ] / 유즈하 리코 Yuzuha Riko cover"
+   "yt": "phony [포니 / ツミキ] / 유즈하 리코 Yuzuha Riko cover",
+   "memberIds": [
+    "riko"
+   ]
   },
   {
    "id": "eYaX9aDtlmA",
@@ -836,7 +1136,10 @@
     "cover",
     "hype"
    ],
-   "yt": "목마름을 외치다 (美波 - カワキヲアメク) / 유즈하 리코 (Yuzuha Riko) cover"
+   "yt": "목마름을 외치다 (美波 - カワキヲアメク) / 유즈하 리코 (Yuzuha Riko) cover",
+   "memberIds": [
+    "riko"
+   ]
   },
   {
    "id": "kNzGpNEdBqw",
@@ -850,7 +1153,10 @@
     "cover",
     "hype"
    ],
-   "yt": "오버라이드 「オーバーライド / 吉田夜世」 - 아야츠노 유니 Cover"
+   "yt": "오버라이드 「オーバーライド / 吉田夜世」 - 아야츠노 유니 Cover",
+   "memberIds": [
+    "yuni"
+   ]
   },
   {
    "id": "DeXGjW0baLo",
@@ -864,7 +1170,10 @@
     "cover",
     "hype"
    ],
-   "yt": "Lilac 「ライラック」 (Mrs. GREEN APPLE) - 아야츠노 유니 Cover"
+   "yt": "Lilac 「ライラック」 (Mrs. GREEN APPLE) - 아야츠노 유니 Cover",
+   "memberIds": [
+    "yuni"
+   ]
   },
   {
    "id": "bRa_zAaaCCE",
@@ -878,7 +1187,10 @@
     "cover",
     "hype"
    ],
-   "yt": "오네가이 달링 「おねがいダーリン」 (ONE - ナナホシ管弦楽団) - 아야츠노 유니 Cover"
+   "yt": "오네가이 달링 「おねがいダーリン」 (ONE - ナナホシ管弦楽団) - 아야츠노 유니 Cover",
+   "memberIds": [
+    "yuni"
+   ]
   },
   {
    "id": "vPFzWl54pt0",
@@ -891,7 +1203,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "참생활 「真生活」 (KAKASHI) - 아야츠노 유니 Cover"
+   "yt": "참생활 「真生活」 (KAKASHI) - 아야츠노 유니 Cover",
+   "memberIds": [
+    "yuni"
+   ]
   },
   {
    "id": "MZNKiadMo3U",
@@ -905,7 +1220,10 @@
     "cover",
     "hype"
    ],
-   "yt": "제육감 [第六感 l Reol] / 시즈키 토아(Shizuki Toa) Cover"
+   "yt": "제육감 [第六感 l Reol] / 시즈키 토아(Shizuki Toa) Cover",
+   "memberIds": [
+    "toa"
+   ]
   },
   {
    "id": "ouKcRBeyKbk",
@@ -919,7 +1237,10 @@
     "cover",
     "night"
    ],
-   "yt": "유령이 되고싶어 [ゆうれいになりたい / 유이카] / 하나요 히요리 (Hanayo Hiyori) Cover"
+   "yt": "유령이 되고싶어 [ゆうれいになりたい / 유이카] / 하나요 히요리 (Hanayo Hiyori) Cover",
+   "memberIds": [
+    "hiyori"
+   ]
   },
   {
    "id": "iAoU1UGPoXc",
@@ -932,7 +1253,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "호랑풍류가 [나와 호랑이님 OST] / 코가네 랑 (Cogane Rang) Cover"
+   "yt": "호랑풍류가 [나와 호랑이님 OST] / 코가네 랑 (Cogane Rang) Cover",
+   "memberIds": [
+    "rang"
+   ]
   },
   {
    "id": "rKQptWhAvO0",
@@ -945,7 +1269,10 @@
    "themes": [
     "cover"
    ],
-   "yt": "도쿄 테디베어 [東京テディベア l Neru] / 토키노 메리 (Tokino Mary) Cover"
+   "yt": "도쿄 테디베어 [東京テディベア l Neru] / 토키노 메리 (Tokino Mary) Cover",
+   "memberIds": [
+    "mary"
+   ]
   },
   {
    "id": "3qRN6mQJ4K4",
@@ -961,7 +1288,11 @@
     "group",
     "night"
    ],
-   "yt": "야화(Night Flower)ㅣ아라하시 타비 x 하나코 나나 「COVER」"
+   "yt": "야화(Night Flower)ㅣ아라하시 타비 x 하나코 나나 「COVER」",
+   "memberIds": [
+    "tabi",
+    "nana"
+   ]
   },
   {
    "id": "CmaLZo-DTlU",
@@ -977,7 +1308,11 @@
     "group",
     "hype"
    ],
-   "yt": "さよーならまたいつか！(안녕, 또 언젠가!) / 아라하시 타비 x 네네코 마시로 Cover"
+   "yt": "さよーならまたいつか！(안녕, 또 언젠가!) / 아라하시 타비 x 네네코 마시로 Cover",
+   "memberIds": [
+    "mashiro",
+    "tabi"
+   ]
   },
   {
    "id": "Qngf5HNfl6Q",
@@ -993,7 +1328,11 @@
     "group",
     "hype"
    ],
-   "yt": "소녀레이(少女レイ) - みきとP | 시라유키 히나 x 유즈하 리코 Cover"
+   "yt": "소녀레이(少女レイ) - みきとP | 시라유키 히나 x 유즈하 리코 Cover",
+   "memberIds": [
+    "hina",
+    "riko"
+   ]
   },
   {
    "id": "yitS4QCqCdU",
@@ -1008,7 +1347,11 @@
     "cover",
     "group"
    ],
-   "yt": "BIG Naughty (서동현) - Joker (Feat. JAMIE) | 하나코 나나 x 시라유키 히나 Cover"
+   "yt": "BIG Naughty (서동현) - Joker (Feat. JAMIE) | 하나코 나나 x 시라유키 히나 Cover",
+   "memberIds": [
+    "nana",
+    "hina"
+   ]
   },
   {
    "id": "EIii4EXsfsU",
@@ -1024,7 +1367,11 @@
     "group",
     "night"
    ],
-   "yt": "JANE DOE (Kenshi Yonezu, Hikaru Utada) | 시라유키 히나 x 아오쿠모 린 Cover"
+   "yt": "JANE DOE (Kenshi Yonezu, Hikaru Utada) | 시라유키 히나 x 아오쿠모 린 Cover",
+   "memberIds": [
+    "hina",
+    "rin"
+   ]
   },
   {
    "id": "hGzklPRul4w",
@@ -1039,7 +1386,10 @@
     "group",
     "hype"
    ],
-   "yt": "セカイ(SEKAI) / 스텔라이브(StelLive) cover"
+   "yt": "セカイ(SEKAI) / 스텔라이브(StelLive) cover",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "5kTp7SQCR_Y",
@@ -1054,7 +1404,10 @@
     "group",
     "hype"
    ],
-   "yt": "STELLIVE  | ' Tell Your World (Livetune) ' Cover"
+   "yt": "STELLIVE  | ' Tell Your World (Livetune) ' Cover",
+   "memberIds": [
+    "stellive"
+   ]
   },
   {
    "id": "6mVByQMyxdY",
@@ -1069,7 +1422,10 @@
     "group",
     "hype"
    ],
-   "yt": "그때 그 시절, 추억의 투니버스 메들리🎈 [StelLive🎀]"
+   "yt": "그때 그 시절, 추억의 투니버스 메들리🎈 [StelLive🎀]",
+   "memberIds": [
+    "stellive"
+   ]
   }
  ]
 }
