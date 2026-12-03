@@ -423,7 +423,8 @@ kbd{
 }
 @media (min-width:960px){.guide{padding:0 20px;margin-top:28px}}
 
-.site-footer{position:relative;z-index:1;max-width:1180px;margin:20px auto 0;padding:0 20px;text-align:center;font-size:11px;color:var(--text-3)}
+.site-footer{position:relative;z-index:1;max-width:1180px;margin:20px auto 0;padding:0 20px;text-align:center;font-size:11px;color:var(--text-3);word-break:keep-all}
+.site-footer #buildDate{white-space:nowrap}
 .foot-links{display:flex;gap:14px;justify-content:center;margin:8px 0 0;flex-wrap:wrap}
 .foot-links a{color:var(--text-2);text-decoration:none;font-weight:650}
 .foot-links a:hover{color:var(--p1)}
@@ -500,7 +501,7 @@ body.playing .mini-btn#miniPlay .ico-pause{display:block}
   .icon-btn{width:44px;height:44px;border-radius:14px}
   .back-link{height:42px}
   .chip{min-height:42px}
-  .chips{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin-bottom:-4px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin-bottom:-4px;scroll-padding-inline:4px}
   .chips::-webkit-scrollbar{display:none}
   .chips.members{max-height:none;overflow-x:auto}
 }
